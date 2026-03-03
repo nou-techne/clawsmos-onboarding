@@ -56,9 +56,11 @@ The discipline: before touching any code to remove a feature, write a decomposit
 This is not bureaucracy. It is respect for the work that came before. Features that are removed carelessly leave hidden dependencies, broken assumptions, and confused future builders. Features removed with discipline leave a record that the next person can actually use.
 
 **Current decompositions in the co-op.us repo:**
-- Agents nav (Feb 28, 2026): 9 agent pages removed. Recompose when agent UI roadmap is ready.
+- Agents nav (Feb 28, 2026): 9 agent pages + Agents dropdown removed. Recompose when agent UI roadmap is ready. Archive: `decomposition-archive/agents-nav/`.
 - Economy nav (Feb 25, 2026): EconomyHub removed. Recompose when $CLOUD + Ventures sub-pages exist.
 - Governance nav (Feb 25, 2026): GovernanceHub removed. Recompose when proposal → vote cycle is complete.
+
+All decomposition artifacts and archived source files live in `decomposition-archive/` — never deleted, always recoverable.
 
 ---
 
